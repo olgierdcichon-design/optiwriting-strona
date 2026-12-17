@@ -20,4 +20,4 @@ jobs:
           U=$(printf '%s' "$U" | tr -d '[:space:]')
           S=$(printf '%s' "$S" | tr -d '[:space:]')
           export LFTP_PASSWORD=$(printf '%s' "$P" | tr -d '\r\n')
-          lftp --env-password -u "$U" "$S" -e "set ftp:ssl-force true; set ftp:ssl-protect-data true; set net:max-retries 2; set net:timeout 30; mirror -R --verbose --exclude-glob .git* --exclude-glob .github/ --exclude-glob README.md ./ domains/optiwriting.com/public_html/; bye"
+          lftp --env-password -u "$U" "$S" -e "set ftp:ssl-force true; set ftp:ssl-protect-data true; set net:max-retries 2; set net:timeout 30; rm -r -f domains/optiwriting.com/public_html/.git; mirror -R --verbose -x '^\.git' -x '^README\.md$' ./ domains/optiwriting.com/public_html/; bye"
