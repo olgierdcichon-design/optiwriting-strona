@@ -1,0 +1,116 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Privacy and cookies | Optiwriting</title><meta name="description" content="Who is responsible for your data, what optiwriting.com collects, why and for how long. How cookies work here and how to change your choice."><link rel="icon" href="../favicon.ico" sizes="48x48"><link rel="icon" href="../ikona-192.png" type="image/png" sizes="192x192"><link rel="apple-touch-icon" href="../apple-touch-icon.png"><link rel="canonical" href="https://optiwriting.com/en/privacy.html"><link rel="alternate" hreflang="pl" href="https://optiwriting.com/prywatnosc.html"><link rel="alternate" hreflang="en" href="https://optiwriting.com/en/privacy.html"><link rel="alternate" hreflang="x-default" href="https://optiwriting.com/en/privacy.html"><style>
+@font-face{font-family:FG;font-weight:400 700;src:local("Franklin Gothic Demi Cond")}
+@font-face{font-family:LatoO;font-weight:400;font-display:swap;src:url(../czcionki/lato-400.woff2) format("woff2")}
+@font-face{font-family:LatoO;font-weight:700;font-display:swap;src:url(../czcionki/lato-700.woff2) format("woff2")}
+:root{--nag:FG,"Avenir Next Condensed","Arial Narrow","Roboto Condensed",sans-serif-condensed,sans-serif;--c:#6B2F4C;--bg:#F0EBE3;--ruch:cubic-bezier(.2,.7,.2,1);interpolate-size:allow-keywords}
+@view-transition{navigation:auto}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font:400 20px/1.55 LatoO,"Lato",sans-serif;background:var(--bg);color:var(--c)}
+section{padding:88px 56px}.k{background:var(--c);color:var(--bg)}a{color:inherit}
+h1,h2,h3{font-family:var(--nag);font-weight:700;text-transform:uppercase;line-height:1.12;letter-spacing:.035em;text-wrap:balance}
+h1{font-size:8vw}h2{font-size:3.6vw}h3{font-size:26px}
+p{max-width:34em;text-wrap:pretty}p+p{margin-top:20px}
+.zd{font-size:2.1vw;line-height:1.4;max-width:26em;margin-top:24px;text-wrap:balance}
+.link,.mail{display:inline-block;margin-top:28px;font-weight:700;font-size:22px;text-underline-offset:8px;text-decoration-thickness:2px;transition:text-underline-offset .3s var(--ruch)}
+.link:hover,.mail:hover{text-underline-offset:3px}
+/* menu jak w SLOY: znika przy przewijaniu w dol, wraca przy przewijaniu w gore */
+.top{position:sticky;top:0;z-index:30;transition:transform .35s var(--ruch)}.top.is-hid{transform:translateY(-100%)}
+nav{display:flex;justify-content:space-between;align-items:center;min-height:72px;padding:12px 56px;font-weight:700;font-size:19px}
+nav b{font:700 30px var(--nag);letter-spacing:.035em;transition:opacity .3s}nav a{text-decoration:none}.top.start b{opacity:0}
+nav a[aria-current]{text-decoration:underline;text-underline-offset:8px;text-decoration-thickness:2px}
+nav div{display:flex;gap:36px}.burger{display:none;font:inherit;color:inherit;background:none;border:0;padding:10px 0;cursor:pointer}
+.roll{display:inline-grid;overflow:clip;vertical-align:bottom;padding-block:.15em;margin-block:-.15em}
+.roll>span{grid-area:1/1;white-space:nowrap;transition:translate .5s var(--ruch)}.roll>span+span{translate:0 120%}
+a:is(:hover,:focus-visible)>.roll>span{translate:0 -120%}a:is(:hover,:focus-visible)>.roll>span+span{translate:0}
+a[aria-current]>.roll>span{translate:none!important}a[aria-current]>.roll>span+span{visibility:hidden}
+.hero{min-height:min(calc(100svh - 72px),720px);padding:16px 56px 40px;display:flex;flex-direction:column}.hero h1{font-size:17.6vw;line-height:.94;letter-spacing:0}
+.hero .zd{font-size:2.5vw}.hero .link{margin:auto 0 0 auto;padding-top:28px}
+.tytul{padding-block:48px 72px}
+.dwa{display:grid;grid-template-columns:5fr 7fr;gap:28px 56px;align-items:start}.dwa>h2{position:sticky;top:96px}.dwa>footer{grid-column:1/-1}
+.poz+.poz{margin-top:32px}.poz h3+p{margin-top:8px}
+.klienci{font:700 2.7vw/1.45 var(--nag);max-width:none;letter-spacing:.02em}
+/* artykul na blogu */
+.wpis article{max-width:720px;margin:0 auto}.wpis h1{font-size:72px}.wpis .zd{font-size:28px}.wpis h2{font-size:30px;margin-top:52px}.wpis h2+p{margin-top:12px}
+.wpis .cytat{font-size:30px;line-height:1.4;margin:32px 0;padding-left:28px;border-left:4px solid;text-wrap:balance}.wpis .link{margin-top:48px}.wpis p,.wpis li{max-width:none}
+.wpis .autor{font-size:17px;margin-top:20px}.wpis h3{font:700 22px/1.4 LatoO,"Lato",sans-serif;text-transform:none;letter-spacing:0;margin-top:30px}.wpis h3+p{margin-top:6px}
+.wpis :is(table,ul,ol)+p{margin-top:28px}.wpis ul,.wpis ol{margin:20px 0 0 24px}.wpis li+li{margin-top:10px}.wpis li{padding-left:6px;text-wrap:pretty}.wpis article p a,.wpis li a{text-underline-offset:4px}
+.spis{margin-top:40px;padding:14px 0;border-block:2px solid}.spis ol{margin-top:8px!important;margin-left:34px;font-size:18px}.spis li+li{margin-top:4px!important}.spis a{text-decoration:none}.spis a:hover{text-decoration:underline}
+table{border-collapse:collapse;width:100%;margin-top:28px;font-size:18px;line-height:1.4}th,td{text-align:left;vertical-align:top;padding:12px 18px 12px 0;border-bottom:1px solid;text-wrap:balance}td:first-child{font-weight:700;min-width:176px}
+/* rozwijane pozycje */
+summary{display:flex;justify-content:space-between;align-items:center;gap:24px;cursor:pointer;list-style:none;padding:10px 0}summary::-webkit-details-marker{display:none}
+summary>:first-child{transition:translate .35s var(--ruch)}summary:hover>:first-child,details[open]>summary>:first-child{translate:10px}
+summary::after{content:"";flex:none;width:22px;height:22px;background:linear-gradient(currentColor,currentColor) center/100% 3px no-repeat,linear-gradient(currentColor,currentColor) center/3px 100% no-repeat;transition:rotate .35s var(--ruch)}
+details[open]>summary::after{rotate:135deg}
+details::details-content{height:0;overflow:clip;transition:height .4s var(--ruch),content-visibility .4s allow-discrete}details[open]::details-content{height:auto}
+.tresc{padding:4px 40px 22px 10px}.uslugi summary{padding:4px 0}.uslugi h2{font-size:5.4vw}.uslugi summary::after{width:34px;height:34px}
+.uslugi .tresc{padding-bottom:32px}.uslugi .tresc .zd{margin:0 0 12px}.uslugi .link{margin-top:18px}
+/* okno zgody na cookies: niemodalne, dwa rowne przyciski */
+.zgoda{position:fixed;z-index:40;right:20px;bottom:20px;width:min(460px,calc(100vw - 40px));max-height:calc(100svh - 40px);overflow:auto;padding:26px 28px 28px;background:var(--bg);color:var(--c);border:3px solid var(--c);font-size:17px;line-height:1.5}
+.zgoda h2{font-size:26px}.zgoda h2:focus{outline:0}.zgoda p{margin-top:10px}.zgoda div{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.zgoda button{font:700 17px/1.2 LatoO,"Lato",sans-serif;padding:13px 8px;border:2px solid var(--c);background:var(--c);color:var(--bg);cursor:pointer}.zgoda button:hover{background:var(--bg);color:var(--c)}.zgoda button:focus-visible{outline-color:var(--c)}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+footer{display:flex;flex-wrap:wrap;gap:12px 32px;margin-top:56px;font-size:18px;font-weight:700}footer a{text-decoration:none}footer a:hover{text-decoration:underline;text-underline-offset:6px}
+@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){
+section:not(.hero,.tytul) :is(.poz,details,.klienci,.duze){animation:wjazd linear both;animation-timeline:view();animation-range:entry 0% entry 90%}
+@keyframes wjazd{from{opacity:.15;transform:translateY(36px)}}}}
+@media(prefers-reduced-motion:reduce){*,::details-content{transition:none!important}@view-transition{navigation:none}}
+@media(max-width:860px){section{padding:56px 22px}h1{font-size:13vw}h2{font-size:8.4vw}h3{font-size:24px}.zd,.hero .zd{font-size:23px}
+nav{flex-wrap:wrap;padding:8px 22px;min-height:60px}.burger{display:block;margin-left:auto}nav div{display:none;flex-direction:column;gap:14px;width:100%;padding:12px 0 20px;font-size:24px}.top.otw div{display:flex}
+.hero{min-height:min(calc(100svh - 60px),640px);padding:16px 22px 32px}.hero h1{font-size:17.6vw}.tytul{padding-block:28px 48px}
+.dwa{grid-template-columns:1fr}.dwa>h2{position:static}.klienci{font-size:6.4vw}.uslugi h2{font-size:10vw}.uslugi summary::after{width:24px;height:24px}.tresc{padding-right:0}.wpis h1{font-size:11vw}.wpis .zd{font-size:23px}.wpis h2{font-size:26px;margin-top:40px}.wpis .cytat{font-size:24px;padding-left:18px}
+thead{display:none}tr{display:block;padding:14px 0;border-bottom:1px solid}td{display:block;border:0;padding:2px 0}td:not(:first-child)::before{content:attr(data-n) ": ";font-weight:700}}
+</style></head><body><header class="top k"><nav><a href="index.html"><b>OPTIWRITING</b></a><button class="burger" aria-expanded="false">Menu</button><div><a href="index.html#services">Services</a><a href="index.html#polish">Polish</a><a href="index.html#about">About</a><a href="index.html#questions">Questions</a><a href="blog.html">Blog</a><a href="index.html#contact">Contact</a><a href="../prywatnosc.html" lang="pl" hreflang="pl">PL</a></div></nav></header><section class="wpis"><article><h1>Privacy and cookies</h1><p class=zd>Who is responsible for your data, why we need it and how long we keep it.</p><h2>In short</h2><ul><li>You give us your details only when you write to us. This site has no forms, accounts or newsletter.</li><li>Google Analytics starts only if you agree. You can change your mind at any time.</li><li>For anything to do with your data, write to <a href="mailto:olgierd@optiwriting.com">olgierd@optiwriting.com</a>.</li></ul><p>Last updated: 14 December 2026.</p><h2>Who is responsible for your data</h2><p>The data controller is Optiwriting Sp. z o.o., a company based in Kraków, Poland: ul. Zygmunta Augusta 5/2, 31-504 Kraków.</p><p>Company register number (KRS): 0001055905. Tax number (NIP): 6751787340. Statistical number (REGON): 526268913. Contact: <a href="mailto:olgierd@optiwriting.com">olgierd@optiwriting.com</a>.</p><h2>What we use, why and for how long</h2><table><thead><tr><th>When</th><th>Legal basis</th><th>How long</th></tr></thead><tbody><tr><td data-n="When">You write to us: your email address, signature, message and any texts you attach</td><td data-n="Legal basis">Legitimate interest: answering you (Article 6(1)(f) GDPR)</td><td data-n="How long">Until the conversation ends or you object</td></tr><tr><td data-n="When">You ask for a quote or we sign a contract</td><td data-n="Legal basis">Steps before a contract, and carrying it out (Article 6(1)(b) GDPR)</td><td data-n="How long">While we work together, then until claims expire, 6 years at most</td></tr><tr><td data-n="When">We issue an invoice</td><td data-n="Legal basis">Legal obligation (Article 6(1)(c) GDPR)</td><td data-n="How long">5 years, counted from the end of the year</td></tr><tr><td data-n="When">You open the site: IP address, date and browser details in server logs</td><td data-n="Legal basis">Legitimate interest: keeping the site safe and running (Article 6(1)(f) GDPR)</td><td data-n="How long">Until the hosting company deletes the logs</td></tr><tr><td data-n="When">You agree to statistics: data from Google Analytics</td><td data-n="Legal basis">Your consent (Article 6(1)(a) GDPR)</td><td data-n="How long">Events for 2 months, user data for 14 months from your last visit</td></tr></tbody></table><p>If you send us a text to look at, we use it only to prepare our reply. We don’t publish it or show it as an example unless you agree.</p><h2>Who else may see your data</h2><ul><li>cyber_Folks, the hosting company that runs our site and email.</li><li>Our accountants, if we issue an invoice.</li><li>A law firm, if a claim has to be pursued.</li><li>Google, if you agree to statistics.</li></ul><p>We don’t sell data or pass it on for advertising.</p><h2>Does your data leave Europe</h2><p>With Google Analytics, data may reach Google LLC in the United States. The transfer is based on the European Commission’s adequacy decision (the Data Privacy Framework) and on standard contractual clauses.</p><h2>Your rights</h2><p>You can ask for access to your data and a copy of it. You can also ask us to correct it, delete it, limit how we use it or move it elsewhere. Where we rely on legitimate interest, you can object.</p><p>You can withdraw your consent at any time. This doesn’t affect what happened before you withdrew it.</p><p>If you think we are breaking the rules, you can complain to the Polish supervisory authority: the President of the Personal Data Protection Office, ul. Stanisława Moniuszki 1A, 00-014 Warszawa, <a href="https://uodo.gov.pl">uodo.gov.pl</a>. If you live or work in another EU country, you can also turn to the authority there.</p><h2>Do you have to give us your data</h2><p>No. But without your email address we can’t reply, and without invoice details we can’t sign a contract. We don’t make automated decisions about you and we don’t build profiles.</p><h2>Cookies</h2><p>A cookie is a small text file that a website saves in your browser. Browser storage works in a similar way.</p><table><thead><tr><th>Name</th><th>What it does</th><th>How long</th><th>Consent needed</th></tr></thead><tbody><tr><td data-n="Name">optiwriting-zgoda (browser storage)</td><td data-n="What it does">Remembers your choice</td><td data-n="How long">12 months, then we ask again</td><td data-n="Consent needed">No</td></tr><tr><td data-n="Name">_ga and _ga_*</td><td data-n="What it does">Google Analytics: count visits and pages read</td><td data-n="How long">Up to 2 years</td><td data-n="Consent needed">Yes</td></tr></tbody></table><h2>Google Analytics</h2><p>The tool is provided by Google Ireland Limited. It shows us which pages were opened, scrolling, clicks on links, the length of a visit, where the visitor came from, the type of device and an approximate location. Advertising features are switched off.</p><p>Until you agree, this site doesn’t connect to Google. If you say no, everything works the same and we collect no data about your visit.</p><h2>How to change your choice</h2><p>Open <a href="#ustawienia-cookies">cookie settings</a> and choose again. The same link is at the bottom of every page. You can also delete cookies in your browser settings.</p><p>This policy is also available <a href="../prywatnosc.html">in Polish</a>.</p></article></section><section class="k"><footer style="margin-top:0"><a href="index.html#services">Services</a><a href="index.html#polish">Polish</a><a href="index.html#about">About</a><a href="index.html#questions">Questions</a><a href="blog.html">Blog</a><a href="index.html#contact">Contact</a><a href="privacy.html">Privacy and cookies</a><a href="#ustawienia-cookies">Cookie settings</a><a href="../index.html" lang="pl">Po polsku</a></footer></section><script>{const top=document.querySelector(".top"),b=top.querySelector(".burger"),dom=!!document.querySelector(".hero");let last=scrollY,tick=false;
+const otw=()=>b.getAttribute("aria-expanded")=="true",fokus=()=>top.contains(document.activeElement)&&document.activeElement.matches(":focus-visible");
+const upd=()=>{tick=false;const y=scrollY,d=y-last;top.classList.toggle("start",dom&&y<260);
+if(y<80||otw()||fokus()||d<-4)top.classList.remove("is-hid");else if(d>6)top.classList.add("is-hid");if(Math.abs(d)>4)last=y};
+addEventListener("scroll",()=>{if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});top.addEventListener("focusin",()=>top.classList.remove("is-hid"));upd();
+const ust=o=>{b.setAttribute("aria-expanded",o);b.textContent=o?"Close":"Menu";top.classList.toggle("otw",o)};b.onclick=()=>ust(!otw());
+top.querySelectorAll("nav div a").forEach(a=>{a.addEventListener("click",()=>ust(false));const t=a.textContent;a.innerHTML='<span class="roll"><span>'+t+'</span><span aria-hidden="true">'+t+'</span></span>'});
+addEventListener("keydown",e=>{if(e.key=="Escape"&&otw()){ust(false);b.focus()}})}</script><script>/* Optiwriting: zgoda na Google Analytics. Przed zgoda nic nie laczy sie z Google. Wzor dzialania: SLOY, zgody.js. */
+(() => {
+  const GA = "G-X492HE16GV", KLUCZ = "optiwriting-zgoda", ROK = 365 * 864e5, HOSTY = ["optiwriting.com", "www.optiwriting.com"];
+  let pamiec = null, okno = null, otwieracz = null, dziala = false;
+  /* Urzadzenia Olgierda: raz otworzyc optiwriting.com/?ja=1 (cofniecie: ?ja=0). Na takim urzadzeniu GA4 w ogole sie nie laduje,
+     wiec jego wizyty nie trafiaja do danych, niezaleznie od sieci i IP. Ten sam mechanizm co w SLOY (zgody.js). */
+  const JA = "optiwriting-ja";
+  try {
+    const ja = new URLSearchParams(location.search).get("ja");
+    if (ja === "1" && localStorage.getItem(JA) !== "1") { localStorage.setItem(JA, "1"); alert("Optiwriting: to urządzenie jest oznaczone jako własne. Analityka się na nim nie włącza.") }
+    if (ja === "0" && localStorage.getItem(JA) === "1") { localStorage.removeItem(JA); alert("Optiwriting: znacznik usunięty. Analityka działa normalnie.") }
+    if (ja !== null && history.replaceState) { const u = new URL(location.href); u.searchParams.delete("ja"); history.replaceState(null, "", u.pathname + u.search + u.hash) }
+  } catch (e) {}
+  const wlasne = () => { try { return localStorage.getItem(JA) === "1" } catch (e) { return false } };
+  const odczyt = () => { let r = pamiec; try { r = JSON.parse(localStorage.getItem(KLUCZ)) || r } catch (e) {} return r && typeof r.zgoda == "boolean" && Date.now() - r.czas < ROK ? r : null };
+  const stan = a => ({ ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied", analytics_storage: a });
+  function zaladuj() {
+    if (dziala || wlasne() || !GA || !HOSTY.includes(location.hostname)) return;
+    dziala = true; window.dataLayer = window.dataLayer || []; window.gtag = function () { dataLayer.push(arguments) };
+    gtag("consent", "default", stan("denied")); gtag("consent", "update", stan("granted")); gtag("js", new Date());
+    gtag("config", GA, { allow_google_signals: false, allow_ad_personalization_signals: false });
+    const s = document.createElement("script"); s.async = true; s.src = "https://www.googletagmanager.com/gtag/js?id=" + GA; document.head.append(s);
+  }
+  function usun() {
+    document.cookie.split(";").map(c => c.split("=")[0].trim()).filter(n => /^_ga(_|$)/.test(n)).forEach(n =>
+      ["", "; domain=" + location.hostname, "; domain=." + location.hostname.replace(/^www\./, "")].forEach(d => document.cookie = n + "=; Max-Age=0; path=/" + d));
+  }
+  function wycofaj() { if (dziala) { window["ga-disable-" + GA] = true; gtag("consent", "update", stan("denied")) } usun(); if (dziala) location.reload() }
+  const stopka = [...document.querySelectorAll("body > section, body > footer")].pop(); /* miejsce na okno w kolorze stopki, nie pod nia */
+  function zamknij() { if (!okno) return; okno.remove(); okno = null; stopka.style.borderBottom = ""; if (otwieracz) otwieracz.focus(); otwieracz = null }
+  function wybierz(zgoda) { pamiec = { zgoda, czas: Date.now() }; try { localStorage.setItem(KLUCZ, JSON.stringify(pamiec)) } catch (e) {} zamknij(); zgoda ? zaladuj() : wycofaj() }
+  const miejsce = () => { if (okno) stopka.style.borderBottom = okno.offsetHeight + 40 + "px solid transparent" };
+  function pokaz(fokus) {
+    if (!okno) {
+      const r = odczyt(); okno = document.createElement("div"); okno.className = "zgoda"; okno.setAttribute("role", "dialog"); okno.setAttribute("aria-labelledby", "zgoda-h"); okno.setAttribute("aria-describedby", "zgoda-p");
+      okno.innerHTML = `<h2 id="zgoda-h" tabindex="-1">Cookies</h2><p id="zgoda-p">If you agree, Google Analytics will show us which pages are read. Nothing runs without your consent. <a href="privacy.html">More about cookies</a></p><p class="stan" hidden></p><div><button type="button">I agree</button><button type="button">I don’t agree</button></div>`;
+      if (r) { okno.querySelector(".stan").textContent = r.zgoda ? "Current choice: agreed." : "Current choice: not agreed."; okno.querySelector(".stan").hidden = false }
+      const [tak, nie] = okno.querySelectorAll("button"); tak.onclick = () => wybierz(true); nie.onclick = () => wybierz(false);
+      okno.onkeydown = e => { if (e.key == "Escape" && odczyt()) zamknij() };
+      document.body.prepend(okno); miejsce();
+    }
+    if (fokus) okno.querySelector("h2").focus();
+  }
+  addEventListener("resize", miejsce);
+  addEventListener("storage", e => { if (e.key == KLUCZ && dziala && !(odczyt() || {}).zgoda) wycofaj() });
+  document.addEventListener("click", e => { const a = e.target.closest('a[href="#ustawienia-cookies"]'); if (a) { e.preventDefault(); otwieracz = a; pokaz(true) } });
+  const r = odczyt(); if (!r) { usun(); pokaz() } else r.zgoda ? zaladuj() : usun();
+})();</script></body></html>

@@ -1,0 +1,116 @@
+<!doctype html><html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kontakt: pokaż mi swój tekst | Optiwriting</title><meta name="description" content="Wyślij link do strony, maila albo opis oferty. Odpiszę, jakie trzy rzeczy warto w nim zmienić i dlaczego."><link rel="icon" href="favicon.ico" sizes="48x48"><link rel="icon" href="ikona-192.png" type="image/png" sizes="192x192"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="canonical" href="https://optiwriting.com/kontakt.html"><style>
+@font-face{font-family:FG;font-weight:400 700;src:local("Franklin Gothic Demi Cond")}
+@font-face{font-family:LatoO;font-weight:400;font-display:swap;src:url(czcionki/lato-400.woff2) format("woff2")}
+@font-face{font-family:LatoO;font-weight:700;font-display:swap;src:url(czcionki/lato-700.woff2) format("woff2")}
+:root{--nag:FG,"Avenir Next Condensed","Arial Narrow","Roboto Condensed",sans-serif-condensed,sans-serif;--c:#6B2F4C;--bg:#F0EBE3;--ruch:cubic-bezier(.2,.7,.2,1);interpolate-size:allow-keywords}
+@view-transition{navigation:auto}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font:400 20px/1.55 LatoO,"Lato",sans-serif;background:var(--bg);color:var(--c)}
+section{padding:88px 56px}.k{background:var(--c);color:var(--bg)}a{color:inherit}
+h1,h2,h3{font-family:var(--nag);font-weight:700;text-transform:uppercase;line-height:1.12;letter-spacing:.035em;text-wrap:balance}
+h1{font-size:8vw}h2{font-size:3.6vw}h3{font-size:26px}
+p{max-width:34em;text-wrap:pretty}p+p{margin-top:20px}
+.zd{font-size:2.1vw;line-height:1.4;max-width:26em;margin-top:24px;text-wrap:balance}
+.link,.mail{display:inline-block;margin-top:28px;font-weight:700;font-size:22px;text-underline-offset:8px;text-decoration-thickness:2px;transition:text-underline-offset .3s var(--ruch)}
+.link:hover,.mail:hover{text-underline-offset:3px}
+/* menu jak w SLOY: znika przy przewijaniu w dol, wraca przy przewijaniu w gore */
+.top{position:sticky;top:0;z-index:30;transition:transform .35s var(--ruch)}.top.is-hid{transform:translateY(-100%)}
+nav{display:flex;justify-content:space-between;align-items:center;min-height:72px;padding:12px 56px;font-weight:700;font-size:19px}
+nav b{font:700 30px var(--nag);letter-spacing:.035em;transition:opacity .3s}nav a{text-decoration:none}.top.start b{opacity:0}
+nav a[aria-current]{text-decoration:underline;text-underline-offset:8px;text-decoration-thickness:2px}
+nav div{display:flex;gap:36px}.burger{display:none;font:inherit;color:inherit;background:none;border:0;padding:10px 0;cursor:pointer}
+.roll{display:inline-grid;overflow:clip;vertical-align:bottom;padding-block:.15em;margin-block:-.15em}
+.roll>span{grid-area:1/1;white-space:nowrap;transition:translate .5s var(--ruch)}.roll>span+span{translate:0 120%}
+a:is(:hover,:focus-visible)>.roll>span{translate:0 -120%}a:is(:hover,:focus-visible)>.roll>span+span{translate:0}
+a[aria-current]>.roll>span{translate:none!important}a[aria-current]>.roll>span+span{visibility:hidden}
+.hero{min-height:min(calc(100svh - 72px),720px);padding:16px 56px 40px;display:flex;flex-direction:column}.hero h1{font-size:17.6vw;line-height:.94;letter-spacing:0}
+.hero .zd{font-size:2.5vw}.hero .link{margin:auto 0 0 auto;padding-top:28px}
+.tytul{padding-block:48px 72px}
+.dwa{display:grid;grid-template-columns:5fr 7fr;gap:28px 56px;align-items:start}.dwa>h2{position:sticky;top:96px}.dwa>footer{grid-column:1/-1}
+.poz+.poz{margin-top:32px}.poz h3+p{margin-top:8px}
+.klienci{font:700 2.7vw/1.45 var(--nag);max-width:none;letter-spacing:.02em}
+/* artykul na blogu */
+.wpis article{max-width:720px;margin:0 auto}.wpis h1{font-size:72px}.wpis .zd{font-size:28px}.wpis h2{font-size:30px;margin-top:52px}.wpis h2+p{margin-top:12px}
+.wpis .cytat{font-size:30px;line-height:1.4;margin:32px 0;padding-left:28px;border-left:4px solid;text-wrap:balance}.wpis .link{margin-top:48px}.wpis p,.wpis li{max-width:none}
+.wpis .autor{font-size:17px;margin-top:20px}.wpis h3{font:700 22px/1.4 LatoO,"Lato",sans-serif;text-transform:none;letter-spacing:0;margin-top:30px}.wpis h3+p{margin-top:6px}
+.wpis :is(table,ul,ol)+p{margin-top:28px}.wpis ul,.wpis ol{margin:20px 0 0 24px}.wpis li+li{margin-top:10px}.wpis li{padding-left:6px;text-wrap:pretty}.wpis article p a,.wpis li a{text-underline-offset:4px}
+.spis{margin-top:40px;padding:14px 0;border-block:2px solid}.spis ol{margin-top:8px!important;margin-left:34px;font-size:18px}.spis li+li{margin-top:4px!important}.spis a{text-decoration:none}.spis a:hover{text-decoration:underline}
+table{border-collapse:collapse;width:100%;margin-top:28px;font-size:18px;line-height:1.4}th,td{text-align:left;vertical-align:top;padding:12px 18px 12px 0;border-bottom:1px solid;text-wrap:balance}td:first-child{font-weight:700;min-width:176px}
+/* rozwijane pozycje */
+summary{display:flex;justify-content:space-between;align-items:center;gap:24px;cursor:pointer;list-style:none;padding:10px 0}summary::-webkit-details-marker{display:none}
+summary>:first-child{transition:translate .35s var(--ruch)}summary:hover>:first-child,details[open]>summary>:first-child{translate:10px}
+summary::after{content:"";flex:none;width:22px;height:22px;background:linear-gradient(currentColor,currentColor) center/100% 3px no-repeat,linear-gradient(currentColor,currentColor) center/3px 100% no-repeat;transition:rotate .35s var(--ruch)}
+details[open]>summary::after{rotate:135deg}
+details::details-content{height:0;overflow:clip;transition:height .4s var(--ruch),content-visibility .4s allow-discrete}details[open]::details-content{height:auto}
+.tresc{padding:4px 40px 22px 10px}.uslugi summary{padding:4px 0}.uslugi h2{font-size:5.4vw}.uslugi summary::after{width:34px;height:34px}
+.uslugi .tresc{padding-bottom:32px}.uslugi .tresc .zd{margin:0 0 12px}.uslugi .link{margin-top:18px}
+/* okno zgody na cookies: niemodalne, dwa rowne przyciski */
+.zgoda{position:fixed;z-index:40;right:20px;bottom:20px;width:min(460px,calc(100vw - 40px));max-height:calc(100svh - 40px);overflow:auto;padding:26px 28px 28px;background:var(--bg);color:var(--c);border:3px solid var(--c);font-size:17px;line-height:1.5}
+.zgoda h2{font-size:26px}.zgoda h2:focus{outline:0}.zgoda p{margin-top:10px}.zgoda div{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.zgoda button{font:700 17px/1.2 LatoO,"Lato",sans-serif;padding:13px 8px;border:2px solid var(--c);background:var(--c);color:var(--bg);cursor:pointer}.zgoda button:hover{background:var(--bg);color:var(--c)}.zgoda button:focus-visible{outline-color:var(--c)}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+footer{display:flex;flex-wrap:wrap;gap:12px 32px;margin-top:56px;font-size:18px;font-weight:700}footer a{text-decoration:none}footer a:hover{text-decoration:underline;text-underline-offset:6px}
+@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){
+section:not(.hero,.tytul) :is(.poz,details,.klienci,.duze){animation:wjazd linear both;animation-timeline:view();animation-range:entry 0% entry 90%}
+@keyframes wjazd{from{opacity:.15;transform:translateY(36px)}}}}
+@media(prefers-reduced-motion:reduce){*,::details-content{transition:none!important}@view-transition{navigation:none}}
+@media(max-width:860px){section{padding:56px 22px}h1{font-size:13vw}h2{font-size:8.4vw}h3{font-size:24px}.zd,.hero .zd{font-size:23px}
+nav{flex-wrap:wrap;padding:8px 22px;min-height:60px}.burger{display:block;margin-left:auto}nav div{display:none;flex-direction:column;gap:14px;width:100%;padding:12px 0 20px;font-size:24px}.top.otw div{display:flex}
+.hero{min-height:min(calc(100svh - 60px),640px);padding:16px 22px 32px}.hero h1{font-size:17.6vw}.tytul{padding-block:28px 48px}
+.dwa{grid-template-columns:1fr}.dwa>h2{position:static}.klienci{font-size:6.4vw}.uslugi h2{font-size:10vw}.uslugi summary::after{width:24px;height:24px}.tresc{padding-right:0}.wpis h1{font-size:11vw}.wpis .zd{font-size:23px}.wpis h2{font-size:26px;margin-top:40px}.wpis .cytat{font-size:24px;padding-left:18px}
+thead{display:none}tr{display:block;padding:14px 0;border-bottom:1px solid}td{display:block;border:0;padding:2px 0}td:not(:first-child)::before{content:attr(data-n) ": ";font-weight:700}}
+</style></head><body><header class="top k"><nav><a href="index.html"><b>OPTIWRITING</b></a><button class="burger" aria-expanded="false">Menu</button><div><a href="index.html#uslugi">Usługi</a><a href="branze.html">Branże</a><a href="szkolenia.html">Szkolenia</a><a href="o-mnie.html">O mnie</a><a href="blog.html">Blog</a><a href="kontakt.html" aria-current=page>Kontakt</a><a href="en/index.html" lang="en" hreflang="en">EN</a></div></nav></header><section class="tytul k"><h1>Pokaż mi<br>swój tekst</h1><div style="margin-top:28px"><p>Wyślij link do strony, maila do klientów albo opis oferty.</p><p>Odpiszę, jakie trzy rzeczy warto w nim zmienić i dlaczego.</p><a class="mail" href="mailto:olgierd@optiwriting.com">olgierd@optiwriting.com</a></div></section><section class="dwa"><h2>Pytania</h2><div><details open><summary><h3>Dlaczego płatne zadanie testowe zamiast portfolio?</h3></summary><div class="tresc"><p>Większość projektów jest objęta umową o poufności, więc nie mogę ich pokazać, nawet prywatnie. Krótki płatny test na Twoich treściach powie więcej niż każda próbka.</p></div></details><details><summary><h3>Z jakimi językami pracujesz?</h3></summary><div class="tresc"><p>Osobiście po polsku i po angielsku. Ze sprawdzonymi zespołami obsługuję też niemiecki, francuski, hiszpański, włoski, czeski, słowacki, ukraiński i rosyjski.</p></div></details><details><summary><h3>Ile to kosztuje?</h3></summary><div class="tresc"><p>To zależy od rodzaju i objętości pracy. Napisz, czego potrzebujesz, a odeślę wycenę.</p></div></details><details><summary><h3>Czy pracujesz z AI?</h3></summary><div class="tresc"><p>Tak. Korzystam z AI na co dzień, sprawdzam to, co napisze, i dbam, żeby tekst brzmiał naturalnie.</p></div></details><details><summary><h3>Czy pracujesz na miejscu?</h3></summary><div class="tresc"><p>Tak, w dowolnym miejscu na świecie. Mogę przyjechać na kilka dni, na przykład na szkolenie albo warsztat, lub dołączyć do zespołu na miesiąc. Na co dzień pracuję zdalnie.</p></div></details></div></section><section class=" k"><footer style="margin-top:0"><a href="strategia.html">Strategia</a><a href="tresci.html">Treści</a><a href="jezyki.html">Języki</a><a href="marki-premium.html">Marki premium</a><a href="szkolenia.html">Szkolenia</a><a href="branze.html">Branże</a><a href="sloy.html">Realizacja: SLOY</a><a href="o-mnie.html">O mnie</a><a href="blog.html">Blog</a><a href="kontakt.html">Kontakt</a><a href="prywatnosc.html">Prywatność i cookies</a><a href="regulamin.html">Regulamin</a><a href="#ustawienia-cookies">Ustawienia cookies</a></footer></section><script>{const top=document.querySelector(".top"),b=top.querySelector(".burger"),dom=!!document.querySelector(".hero");let last=scrollY,tick=false;
+const otw=()=>b.getAttribute("aria-expanded")=="true",fokus=()=>top.contains(document.activeElement)&&document.activeElement.matches(":focus-visible");
+const upd=()=>{tick=false;const y=scrollY,d=y-last;top.classList.toggle("start",dom&&y<260);
+if(y<80||otw()||fokus()||d<-4)top.classList.remove("is-hid");else if(d>6)top.classList.add("is-hid");if(Math.abs(d)>4)last=y};
+addEventListener("scroll",()=>{if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});top.addEventListener("focusin",()=>top.classList.remove("is-hid"));upd();
+const ust=o=>{b.setAttribute("aria-expanded",o);b.textContent=o?"Zamknij":"Menu";top.classList.toggle("otw",o)};b.onclick=()=>ust(!otw());
+top.querySelectorAll("nav div a").forEach(a=>{a.addEventListener("click",()=>ust(false));const t=a.textContent;a.innerHTML='<span class="roll"><span>'+t+'</span><span aria-hidden="true">'+t+'</span></span>'});
+addEventListener("keydown",e=>{if(e.key=="Escape"&&otw()){ust(false);b.focus()}})}</script><script>/* Optiwriting: zgoda na Google Analytics. Przed zgoda nic nie laczy sie z Google. Wzor dzialania: SLOY, zgody.js. */
+(() => {
+  const GA = "G-X492HE16GV", KLUCZ = "optiwriting-zgoda", ROK = 365 * 864e5, HOSTY = ["optiwriting.com", "www.optiwriting.com"];
+  let pamiec = null, okno = null, otwieracz = null, dziala = false;
+  /* Urzadzenia Olgierda: raz otworzyc optiwriting.com/?ja=1 (cofniecie: ?ja=0). Na takim urzadzeniu GA4 w ogole sie nie laduje,
+     wiec jego wizyty nie trafiaja do danych, niezaleznie od sieci i IP. Ten sam mechanizm co w SLOY (zgody.js). */
+  const JA = "optiwriting-ja";
+  try {
+    const ja = new URLSearchParams(location.search).get("ja");
+    if (ja === "1" && localStorage.getItem(JA) !== "1") { localStorage.setItem(JA, "1"); alert("Optiwriting: to urządzenie jest oznaczone jako własne. Analityka się na nim nie włącza.") }
+    if (ja === "0" && localStorage.getItem(JA) === "1") { localStorage.removeItem(JA); alert("Optiwriting: znacznik usunięty. Analityka działa normalnie.") }
+    if (ja !== null && history.replaceState) { const u = new URL(location.href); u.searchParams.delete("ja"); history.replaceState(null, "", u.pathname + u.search + u.hash) }
+  } catch (e) {}
+  const wlasne = () => { try { return localStorage.getItem(JA) === "1" } catch (e) { return false } };
+  const odczyt = () => { let r = pamiec; try { r = JSON.parse(localStorage.getItem(KLUCZ)) || r } catch (e) {} return r && typeof r.zgoda == "boolean" && Date.now() - r.czas < ROK ? r : null };
+  const stan = a => ({ ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied", analytics_storage: a });
+  function zaladuj() {
+    if (dziala || wlasne() || !GA || !HOSTY.includes(location.hostname)) return;
+    dziala = true; window.dataLayer = window.dataLayer || []; window.gtag = function () { dataLayer.push(arguments) };
+    gtag("consent", "default", stan("denied")); gtag("consent", "update", stan("granted")); gtag("js", new Date());
+    gtag("config", GA, { allow_google_signals: false, allow_ad_personalization_signals: false });
+    const s = document.createElement("script"); s.async = true; s.src = "https://www.googletagmanager.com/gtag/js?id=" + GA; document.head.append(s);
+  }
+  function usun() {
+    document.cookie.split(";").map(c => c.split("=")[0].trim()).filter(n => /^_ga(_|$)/.test(n)).forEach(n =>
+      ["", "; domain=" + location.hostname, "; domain=." + location.hostname.replace(/^www\./, "")].forEach(d => document.cookie = n + "=; Max-Age=0; path=/" + d));
+  }
+  function wycofaj() { if (dziala) { window["ga-disable-" + GA] = true; gtag("consent", "update", stan("denied")) } usun(); if (dziala) location.reload() }
+  const stopka = [...document.querySelectorAll("body > section, body > footer")].pop(); /* miejsce na okno w kolorze stopki, nie pod nia */
+  function zamknij() { if (!okno) return; okno.remove(); okno = null; stopka.style.borderBottom = ""; if (otwieracz) otwieracz.focus(); otwieracz = null }
+  function wybierz(zgoda) { pamiec = { zgoda, czas: Date.now() }; try { localStorage.setItem(KLUCZ, JSON.stringify(pamiec)) } catch (e) {} zamknij(); zgoda ? zaladuj() : wycofaj() }
+  const miejsce = () => { if (okno) stopka.style.borderBottom = okno.offsetHeight + 40 + "px solid transparent" };
+  function pokaz(fokus) {
+    if (!okno) {
+      const r = odczyt(); okno = document.createElement("div"); okno.className = "zgoda"; okno.setAttribute("role", "dialog"); okno.setAttribute("aria-labelledby", "zgoda-h"); okno.setAttribute("aria-describedby", "zgoda-p");
+      okno.innerHTML = `<h2 id="zgoda-h" tabindex="-1">Pliki cookie</h2><p id="zgoda-p">Za Twoją zgodą Google Analytics pokaże nam, które teksty są czytane. Bez zgody nic się nie uruchomi. <a href="prywatnosc.html">Więcej o cookies</a></p><p class="stan" hidden></p><div><button type="button">Zgadzam się</button><button type="button">Nie zgadzam się</button></div>`;
+      if (r) { okno.querySelector(".stan").textContent = r.zgoda ? "Obecny wybór: zgoda." : "Obecny wybór: brak zgody."; okno.querySelector(".stan").hidden = false }
+      const [tak, nie] = okno.querySelectorAll("button"); tak.onclick = () => wybierz(true); nie.onclick = () => wybierz(false);
+      okno.onkeydown = e => { if (e.key == "Escape" && odczyt()) zamknij() };
+      document.body.prepend(okno); miejsce();
+    }
+    if (fokus) okno.querySelector("h2").focus();
+  }
+  addEventListener("resize", miejsce);
+  addEventListener("storage", e => { if (e.key == KLUCZ && dziala && !(odczyt() || {}).zgoda) wycofaj() });
+  document.addEventListener("click", e => { const a = e.target.closest('a[href="#ustawienia-cookies"]'); if (a) { e.preventDefault(); otwieracz = a; pokaz(true) } });
+  const r = odczyt(); if (!r) { usun(); pokaz() } else r.zgoda ? zaladuj() : usun();
+})();</script></body></html>
