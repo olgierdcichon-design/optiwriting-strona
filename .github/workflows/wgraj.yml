@@ -10,6 +10,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Test FTP
+        continue-on-error: true
+        env:
+          S: ${{ secrets.FTP_SERVER }}
+          U: ${{ secrets.FTP_USERNAME }}
+          P: ${{ secrets.FTP_PASSWORD }}
+        run: |
+          curl -s https://api.ipify.org; echo
+          curl -v --ssl-reqd --list-only --max-time 30 "ftp://$S/" --user "$U:$P" 2>&1 | grep -v -i -E "^> PASS" | head -40
       - uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
           server: ${{ secrets.FTP_SERVER }}
