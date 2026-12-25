@@ -21,3 +21,27 @@ jobs:
           S=$(printf '%s' "$S" | tr -d '[:space:]')
           export LFTP_PASSWORD=$(printf '%s' "$P" | tr -d '\r\n')
           lftp --env-password -u "$U" "$S" -e "set ftp:ssl-force true; set ftp:ssl-protect-data true; set net:max-retries 2; set net:timeout 30; rm -r -f domains/optiwriting.com/public_html/.git; mirror -R --verbose -x '^\.git' -x '^README\.md$' ./ domains/optiwriting.com/public_html/; bye"
+      - name: Przekierowanie www na adres bez www
+        env:
+          S: ${{ secrets.FTP_SERVER }}
+          U: ${{ secrets.FTP_USERNAME }}
+          P: ${{ secrets.FTP_PASSWORD }}
+        run: |
+          # .htaccess na serwerze zostaje: reguly dopisujemy na poczatku, raz; kopia trafia poza public_html
+          U=$(printf '%s' "$U" | tr -d '[:space:]')
+          S=$(printf '%s' "$S" | tr -d '[:space:]')
+          export LFTP_PASSWORD=$(printf '%s' "$P" | tr -d '\r\n')
+          K="set cmd:fail-exit true; set ftp:ssl-force true; set ftp:ssl-protect-data true; set net:max-retries 2; set net:timeout 30; cd domains/optiwriting.com"
+          T=$(mktemp -d)
+          lftp --env-password -u "$U" "$S" -e "$K; get public_html/.htaccess -o $T/stary; bye"
+          test -f "$T/stary"
+          if grep -q 'optiwriting-www' "$T/stary"; then echo "Reguly juz sa."; exit 0; fi
+          {
+            echo '# optiwriting-www: poczatek'
+            echo 'RewriteEngine On'
+            echo 'RewriteCond %{HTTP_HOST} ^www\.optiwriting\.com$ [NC]'
+            echo 'RewriteRule ^(.*)$ https://optiwriting.com/$1 [R=301,L]'
+            echo '# optiwriting-www: koniec'
+            cat "$T/stary"
+          } > "$T/nowy"
+          lftp --env-password -u "$U" "$S" -e "$K; put $T/stary -o htaccess-kopia-przed-www; put $T/nowy -o public_html/.htaccess; bye"
