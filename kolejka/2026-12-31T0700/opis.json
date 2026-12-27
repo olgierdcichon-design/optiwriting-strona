@@ -1,0 +1,29 @@
+{
+ "kiedy": "2026-12-31T07:00",
+ "strony": [
+  "wpis-have-a-par-tea-po-polsku.html",
+  "en/have-a-par-tea-in-polish.html"
+ ],
+ "przed": {
+  "blog.html": "a9c597703748389cbc966052e3bfc481a91f7c6507bcd800065333844dc15994",
+  "en/blog.html": "c08f605cd89ad6ad7fa277e1e1d50723382e8354beaef5e5529342d0be0ebf7d",
+  "sitemap.xml": "45e1c00cefbf9b792095b42447785bb223df35ff43f73e937bc70351c62efb67",
+  "wpis-have-a-par-tea-po-polsku.html": null,
+  "grafiki/have-a-par-tea-po-polsku.png": null,
+  "podglady/wpis-have-a-par-tea-po-polsku.png": null,
+  "en/have-a-par-tea-in-polish.html": null,
+  "grafiki/have-a-par-tea-in-polish.png": null,
+  "podglady/en/have-a-par-tea-in-polish.png": null
+ },
+ "po": {
+  "blog.html": "ae2da39d70534f501c6b325d06bb2c227db9e21df5da1e1162047c40402f9959",
+  "en/blog.html": "ad90cf4a9e1b17e2f14cd3df08ab6ac287d2d0bc84bd814c32bc2cf2f790966b",
+  "sitemap.xml": "87df33a1c7e3956553374467396c6d1c1e2c6e8aaa26f30d271a2e822d60c3a2",
+  "wpis-have-a-par-tea-po-polsku.html": "091ce3c60f7dbfa0e8898f015ffa1a40e95bf8fd51106f4066373e065d01dc79",
+  "grafiki/have-a-par-tea-po-polsku.png": "e553c98d25a7a5d4e9789a19130c42cbd45b092d16b30452edc5c05599f4e5d0",
+  "podglady/wpis-have-a-par-tea-po-polsku.png": "5b81f0aba49c0e1092531b93775b9f451399e6ed4127580e7d8d19566936fe0c",
+  "en/have-a-par-tea-in-polish.html": "40291bc2d06c5766858942aa9f7268be853ec2046b60530db1772e2f3855777e",
+  "grafiki/have-a-par-tea-in-polish.png": "b78a0693df7988f2a9a093a778caeb27e0ec2403295da785dd4bd254d4e66f5d",
+  "podglady/en/have-a-par-tea-in-polish.png": "87eb84791655c71034ecb777182eb8292676e445d08e1a7201766c9f746680a8"
+ }
+}
