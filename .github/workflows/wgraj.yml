@@ -4,14 +4,27 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: '7 4-20 * * *'  # co godzine; zima 5:07-21:07, latem 6:07-22:07 czasu polskiego
+
+permissions:
+  contents: write
+
+concurrency:
+  group: wgraj
 
 jobs:
   wgraj:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: sudo apt-get install -y -qq lftp
+      - name: Kolejka publikacji
+        id: kolejka
+        run: python3 .github/kolejka.py naloz
+      - if: github.event_name != 'schedule' || steps.kolejka.outputs.nowe == 'tak'
+        run: sudo apt-get install -y -qq lftp
       - name: Wgraj przez FTPS
+        if: github.event_name != 'schedule' || steps.kolejka.outputs.nowe == 'tak'
         env:
           S: ${{ secrets.FTP_SERVER }}
           U: ${{ secrets.FTP_USERNAME }}
@@ -20,8 +33,20 @@ jobs:
           U=$(printf '%s' "$U" | tr -d '[:space:]')
           S=$(printf '%s' "$S" | tr -d '[:space:]')
           export LFTP_PASSWORD=$(printf '%s' "$P" | tr -d '\r\n')
-          lftp --env-password -u "$U" "$S" -e "set ftp:ssl-force true; set ftp:ssl-protect-data true; set net:max-retries 2; set net:timeout 30; rm -r -f domains/optiwriting.com/public_html/.git; mirror -R --verbose -x '^\.git' -x '^README\.md$' ./ domains/optiwriting.com/public_html/; bye"
+          lftp --env-password -u "$U" "$S" -e "set ftp:ssl-force true; set ftp:ssl-protect-data true; set net:max-retries 2; set net:timeout 30; rm -r -f domains/optiwriting.com/public_html/.git; mirror -R --verbose -x '^\.git' -x '^kolejka/' -x '^README\.md$' ./ domains/optiwriting.com/public_html/; bye"
+      - name: Zapisz opublikowane w repo
+        if: steps.kolejka.outputs.nowe == 'tak'
+        run: |
+          git config user.name "Kolejka Optiwriting"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Publikacja z kolejki"
+          git push
+      - name: Sprawdz na zywo i zglos wyszukiwarkom
+        if: steps.kolejka.outputs.nowe == 'tak'
+        run: python3 .github/kolejka.py zglos
       - name: Przekierowanie www na adres bez www
+        if: github.event_name != 'schedule'
         env:
           S: ${{ secrets.FTP_SERVER }}
           U: ${{ secrets.FTP_USERNAME }}
