@@ -1,0 +1,29 @@
+{
+ "kiedy": "2026-12-28T07:00",
+ "strony": [
+  "wpis-komplementy-jak-u-okulisty.html",
+  "en/polish-compliments-eye-chart-banners.html"
+ ],
+ "przed": {
+  "blog.html": "a9c597703748389cbc966052e3bfc481a91f7c6507bcd800065333844dc15994",
+  "en/blog.html": "c08f605cd89ad6ad7fa277e1e1d50723382e8354beaef5e5529342d0be0ebf7d",
+  "sitemap.xml": "45e1c00cefbf9b792095b42447785bb223df35ff43f73e937bc70351c62efb67",
+  "wpis-komplementy-jak-u-okulisty.html": null,
+  "grafiki/komplement-wzrok.png": null,
+  "podglady/wpis-komplementy-jak-u-okulisty.png": null,
+  "en/polish-compliments-eye-chart-banners.html": null,
+  "grafiki/compliments-eye-test.png": null,
+  "podglady/en/polish-compliments-eye-chart-banners.png": null
+ },
+ "po": {
+  "blog.html": "dbc01a0da0af423f781ce66ad3b6962666219acd6aa67768165de43d5b6e6ea6",
+  "en/blog.html": "ce2cff615470915f55371982858ff37d286ec3fe48a387895499183f2b8ad2d7",
+  "sitemap.xml": "adce4097ad5de02cc0248fb0ffd5778df890cc0d8ef709e159d119addd791a8b",
+  "wpis-komplementy-jak-u-okulisty.html": "0a370708995af9aa9240273cd62e23f1ef84bce1a89dd1dfe9caba1a97411b6a",
+  "grafiki/komplement-wzrok.png": "c5cfeb732bc21998f809b866c460a3ca31f82980d0f529d74f5c1d33b38df6a6",
+  "podglady/wpis-komplementy-jak-u-okulisty.png": "225f5c3d843115c0021dac51c0b943edccf3fa432060958854f3adfc7b9e3d15",
+  "en/polish-compliments-eye-chart-banners.html": "70ee9f1743fe0640a90b1c3c6705626204ad2de1c85702cd2a5cafbdd48731cc",
+  "grafiki/compliments-eye-test.png": "21862b4508318c0fe079e59586841ceb9022cb8aa401ea153ab851619cdf1209",
+  "podglady/en/polish-compliments-eye-chart-banners.png": "306061afa580291a2327d77b358839f2af6e0efa229dbb6b9ed3ce1d0eeec96c"
+ }
+}
