@@ -18,6 +18,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0  # historia potrzebna do ustalenia, co sie zmienilo
       - name: Kolejka publikacji
         id: kolejka
         run: python3 .github/kolejka.py naloz
@@ -33,7 +35,16 @@ jobs:
           U=$(printf '%s' "$U" | tr -d '[:space:]')
           S=$(printf '%s' "$S" | tr -d '[:space:]')
           export LFTP_PASSWORD=$(printf '%s' "$P" | tr -d '\r\n')
-          lftp --env-password -u "$U" "$S" -e "set ftp:ssl-force true; set ftp:ssl-protect-data true; set net:max-retries 2; set net:timeout 30; rm -r -f domains/optiwriting.com/public_html/.git; mirror -R --verbose -x '^\.git' -x '^kolejka/' -x '^README\.md$' ./ domains/optiwriting.com/public_html/; bye"
+          # znacznik poza public_html: commit z ostatniego udanego wgrania; reczne uruchomienie workflow wgrywa wszystko
+          K="set ftp:ssl-force true; set ftp:ssl-protect-data true; set net:max-retries 2; set net:timeout 30; cd domains/optiwriting.com || exit 1"
+          T=$(mktemp -d)
+          if [ "$GITHUB_EVENT_NAME" != workflow_dispatch ]; then
+            lftp --env-password -u "$U" "$S" -e "$K; get wgrany-commit -o $T/ostatni; bye" || echo "Brak znacznika."
+          fi
+          python3 .github/zmienione.py "$(cat "$T/ostatni" 2>/dev/null)" "$T/nowe"
+          git rev-parse HEAD > "$T/wgrany-commit"
+          # use-temp-file: plik laduje sie pod nazwa tymczasowa i dopiero gotowy zastepuje stary, wiec strona nie znika
+          lftp --env-password -u "$U" "$S" -e "$K; set xfer:use-temp-file yes; mirror -R --transfer-all --verbose $T/nowe/ public_html/ && put $T/wgrany-commit -o wgrany-commit || exit 1; bye"
       - name: Zapisz opublikowane w repo
         if: steps.kolejka.outputs.nowe == 'tak'
         run: |
