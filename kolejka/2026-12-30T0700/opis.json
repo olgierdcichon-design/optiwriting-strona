@@ -1,0 +1,35 @@
+{
+ "kiedy": "2026-12-30T07:00",
+ "strony": [
+  "wpis-kobold-dustin-lokalizacja-reklamy.html",
+  "en/kobold-dustin-ad-localization.html"
+ ],
+ "przed": {
+  "blog.html": "6b257a98e31a2eb3ac8847314bec95daddf2551d8e8306c81254997d2a2023f1",
+  "en/blog.html": "d2c68816056090165f35f3e0ae13114f0ad567a7f9e37e38f1de7440b71ee2d3",
+  "sitemap.xml": "bc027835b843e51281b633c9fe62ee22714500fc79add0eefb393f5cad8ab43e",
+  "wpis-kobold-dustin-lokalizacja-reklamy.html": null,
+  "grafiki/filmy/7z0IZNYR0-4.jpg": null,
+  "grafiki/filmy/934aOBQNsHw.jpg": null,
+  "grafiki/filmy/qf-w1TOZEa4.jpg": null,
+  "grafiki/kobold-dustin.png": null,
+  "podglady/wpis-kobold-dustin-lokalizacja-reklamy.png": null,
+  "en/kobold-dustin-ad-localization.html": null,
+  "grafiki/kobold-dustin-en.png": null,
+  "podglady/en/kobold-dustin-ad-localization.png": null
+ },
+ "po": {
+  "blog.html": "dae6e58ea4a76471a7ef3248cfc5a85bfbf6776c182886cede3810262106a67d",
+  "en/blog.html": "1da2f445b208b2a35d25fe31385a5da95cdf612f6d018200c6291a7a0d403964",
+  "sitemap.xml": "c57ac858d577b207a6739f7278b77cacf78b5bf427f5c0fc4e5fce88cc5904ce",
+  "wpis-kobold-dustin-lokalizacja-reklamy.html": "462cc77c7e7c96094bf27f92efb99b5c92d31cac3f8661e9ed35f9c3023e7eee",
+  "grafiki/filmy/7z0IZNYR0-4.jpg": "471855456fad31f7febb1957eadc3070b3f9c43a6cf56fa169348425bab54256",
+  "grafiki/filmy/934aOBQNsHw.jpg": "d5be27f675d1c2c245a0ba4eeb5f534a9ad95f35c422c4202a28ad8c3b87a162",
+  "grafiki/filmy/qf-w1TOZEa4.jpg": "4e1cea86557d0806ea8c49f23c1d62acfbc653e2d9aa003e1a33325195713b44",
+  "grafiki/kobold-dustin.png": "0674f4ce3667526dcf2d780560c8fd0858dcff7e295bf1e98c075c9b83714cb7",
+  "podglady/wpis-kobold-dustin-lokalizacja-reklamy.png": "5a04f87691d80153e351738ed18e6de42fbb489302b751e298faff4c44d966b3",
+  "en/kobold-dustin-ad-localization.html": "22b7993769e4d6e2b18e06bdcbc76affa2df56002e9114732a534ef4ff9ce3d5",
+  "grafiki/kobold-dustin-en.png": "c30fc9b86c2ab45b8ad94321c7dd7d3a7dcac11b843bb4604145c21b9f7668ac",
+  "podglady/en/kobold-dustin-ad-localization.png": "0317994adc47e56c587273b6189b19d60966c23682f305fd48099b67637fed39"
+ }
+}
