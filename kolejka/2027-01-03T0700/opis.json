@@ -1,0 +1,27 @@
+{
+ "kiedy": "2027-01-03T07:00",
+ "strony": [
+  "wpis-zuzyte-slowa-w-tekstach-firm.html",
+  "en/overused-words-in-business-copy.html"
+ ],
+ "przed": {
+  "blog.html": "3f11833c803eb2a719e4c462e8f93be08f184f286153c411f13d9382d03d1a14",
+  "en/blog.html": "9afa05b3c826f0e30f2d3b04dca1600754a60087712b763f4f355ea6d9223add",
+  "sitemap.xml": "e063a387c23fa644b97092581d0663383fd598c2a78662f63f0b65d74095e99c",
+  "wpis-zuzyte-slowa-w-tekstach-firm.html": null,
+  "grafiki/filmy/2qUrw87uKDY.jpg": null,
+  "podglady/wpis-zuzyte-slowa-w-tekstach-firm.png": null,
+  "en/overused-words-in-business-copy.html": null,
+  "podglady/en/overused-words-in-business-copy.png": null
+ },
+ "po": {
+  "blog.html": "894ceaca939c777d9c0868844fdab02f9fe2b9451e7c0d49992beaa47281a6b0",
+  "en/blog.html": "e93371cf13878fa6adefe2b432e531d8b27a1042caa2d5d3137c9ffb50385032",
+  "sitemap.xml": "439ed3ab16f9b5cb7b8b14259bb5488f3e243bd9fa23b8f27179bf8e6ccd96fd",
+  "wpis-zuzyte-slowa-w-tekstach-firm.html": "15064038059efad6026f58948cf5b7ea931cceed29675722525f88da5207c1f2",
+  "grafiki/filmy/2qUrw87uKDY.jpg": "15793689d999ac7b492844db674905663dd71937f0d58da39de35115bef5fb1b",
+  "podglady/wpis-zuzyte-slowa-w-tekstach-firm.png": "d5740fc74dfe28cffec3ac47d03208cd5f1712493dc51a64810a0055c5d5fbb6",
+  "en/overused-words-in-business-copy.html": "d8641bd1b0761942904ce13c90991f7dd924524f7b69c4f9bad5ff5abad3ca2e",
+  "podglady/en/overused-words-in-business-copy.png": "3836eb2af3d6781b5e91c486f818a87f88e6745f576822f7a068f75389ddfa56"
+ }
+}
