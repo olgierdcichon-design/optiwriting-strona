@@ -1,0 +1,29 @@
+{
+ "kiedy": "2027-01-02T07:00",
+ "strony": [
+  "wpis-brief-dla-copywritera.html",
+  "en/copywriting-brief-template.html"
+ ],
+ "przed": {
+  "blog.html": "108a29a7aa47e167fc12dfd38c6750fce368d0af8b901defd96bf70e8b2b991e",
+  "en/blog.html": "6333935c33f1151a0bbf7d6b8cbddb8b8e71d33027c441a89c3072432e17561e",
+  "sitemap.xml": "eb8baa222d3e57c6f63333fcf06201a6c3542b411d0c9e9ff647b133fc0c4333",
+  "wpis-brief-dla-copywritera.html": null,
+  "grafiki/filmy/owGykVbfgUE.jpg": null,
+  "grafiki/filmy/znGJf1ZKnTU.jpg": null,
+  "podglady/wpis-brief-dla-copywritera.png": null,
+  "en/copywriting-brief-template.html": null,
+  "podglady/en/copywriting-brief-template.png": null
+ },
+ "po": {
+  "blog.html": "3f11833c803eb2a719e4c462e8f93be08f184f286153c411f13d9382d03d1a14",
+  "en/blog.html": "9afa05b3c826f0e30f2d3b04dca1600754a60087712b763f4f355ea6d9223add",
+  "sitemap.xml": "e063a387c23fa644b97092581d0663383fd598c2a78662f63f0b65d74095e99c",
+  "wpis-brief-dla-copywritera.html": "69cb520fe23027d424d3720d904f48e1140dc8fcc60cd7f935612729b08f1de9",
+  "grafiki/filmy/owGykVbfgUE.jpg": "e6421c3203810161ec112828754b839db7bcf36a76e4f60eeb1b9907f4fbad8e",
+  "grafiki/filmy/znGJf1ZKnTU.jpg": "b71932859f6939bcb3932d71f891905b38d4a26b202705a57fcf5a12fdd9f11f",
+  "podglady/wpis-brief-dla-copywritera.png": "11874028939f540a0b01b7f8cba6ad5ed626a1d6584aabb6e7bc1b988f371762",
+  "en/copywriting-brief-template.html": "7c8a5b6a3d57ea31087bf2bae2ff63f36e61ca93447149bb0f65708a899d5a73",
+  "podglady/en/copywriting-brief-template.png": "7f1d0bac46bbebf1d9e65e6bbcd24b4c2f65d58790e4e27af99be548c34c1c8e"
+ }
+}
