@@ -1,0 +1,25 @@
+{
+ "kiedy": "2027-01-04T07:00",
+ "strony": [
+  "wpis-nazwy-osiedli.html",
+  "en/housing-development-names-poland.html"
+ ],
+ "przed": {
+  "blog.html": "894ceaca939c777d9c0868844fdab02f9fe2b9451e7c0d49992beaa47281a6b0",
+  "en/blog.html": "e93371cf13878fa6adefe2b432e531d8b27a1042caa2d5d3137c9ffb50385032",
+  "sitemap.xml": "439ed3ab16f9b5cb7b8b14259bb5488f3e243bd9fa23b8f27179bf8e6ccd96fd",
+  "wpis-nazwy-osiedli.html": null,
+  "podglady/wpis-nazwy-osiedli.png": null,
+  "en/housing-development-names-poland.html": null,
+  "podglady/en/housing-development-names-poland.png": null
+ },
+ "po": {
+  "blog.html": "e4816b2c9dd62f363e199799d40966c2ff0a421b139bc0dfcdc56a79ce7640da",
+  "en/blog.html": "e8183c3ad5fff749efc940e40c3d30f80ff12df7a17489782a761ae7fa76078f",
+  "sitemap.xml": "78352272f0a7531f8584a9aa68b92f30fccf03c2df32ba4127a67fd1ff63f0fc",
+  "wpis-nazwy-osiedli.html": "fa4861ad35c97cb2806c58b38594a6f1cc3e100a8254306a3fffb4af2811488e",
+  "podglady/wpis-nazwy-osiedli.png": "d6d5ec600371df2fae0c587dd452e16cad857ec5738c852a8d6edb0b5628c0c4",
+  "en/housing-development-names-poland.html": "a37009f70a8fbec67cd9abd88e1399bf283d39dd22a572c454c9e03dc8cac658",
+  "podglady/en/housing-development-names-poland.png": "9fe5545ffc283a5c7eee73fbf8471ec002af568a602ecfeef55107c4a67cc310"
+ }
+}
